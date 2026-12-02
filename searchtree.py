@@ -61,7 +61,7 @@ class SearchTree(MutableSet):
     def __repr__(self) -> str:
         return f"SearchTree({(item for item in self._root.traverse())})"
 
-    def __contains__(self) -> bool:
+    def __contains__(self, value) -> bool:
         return False
 
     def __len__(self) -> int:
